@@ -1,0 +1,54 @@
+.gray-bg {
+    background-color: #d3d3d3;
+    font-family: sans-serif;
+    padding: 50px 20px;
+}
+
+.flex-container {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 30px;
+}
+
+.flex-item {
+    display: inline-block;
+
+    background-color: #ffffff;
+    width: 250px;
+    padding: 20px;
+
+    border: 1px solid #b0b0b0;
+
+    box-shadow: 4px 4px 10px rgba(0, 0, 0, 0.2);
+
+    order: 0;
+    flex: 0 1 auto;
+    align-self: auto;
+}
+
+/* Заголовок з 2 тінями (ВИМОГА ЗАВДАННЯ) */
+.box-title {
+    color: #888;
+
+    text-shadow: 0px -1px 0px #ffffff,
+                 0px 2px 2px #555555;
+}
+
+/* "наклейка" (pseudoelement ::before) */
+.flex-item::before {
+    content: "";
+    display: block;
+
+    width: 60px;
+    height: 20px;
+
+    background-color: rgba(255, 165, 0, 0.5);
+
+    border-radius: 10px 10px 0 0;
+
+    margin-top: -30px;
+    margin-left: 50px;
+}
